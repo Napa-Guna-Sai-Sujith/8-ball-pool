@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { TABLE_WIDTH, TABLE_HEIGHT, MAX_POWER, PLAY_LEFT, PLAY_TOP, PLAY_WIDTH, PLAY_HEIGHT, PLAY_BOTTOM, BALL_RADIUS, FELT_COLORS, WOOD_COLORS } from './game/constants';
 import { createBall, updatePhysics, areBallsMoving, shootCueBall, checkPocketResult, resetCueBall } from './game/physics';
 import { getRackPositions, getRackBallNumbers } from './game/constants';
@@ -870,6 +871,7 @@ export default function App() {
           </div>
         </div>
       )}
+      <Analytics />
     </div>
   );
 }
